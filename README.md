@@ -1,16 +1,18 @@
 # SAEMO
 SLOVENSKÉ AMATÉRSKE ELEKTROMAGNETICKÉ OBSERVATÓRIUM
+Slovakia-AEMO
 
-*SLOVAKIA-AEMO
+SAEMO je komunitný, dobrovoľnícky a amatérsky interferometrický rádioteleskop založený na princípe zdieľanej apertúry.
 
-KOMUNITNÝ DOBROVOĽNÍCKY AMATÉRSKY INTERFEROMETRICKÝ RÁDIOTELESKOP.
+Každý účastník, ktorý prispieva vlastnými prijímačmi a spĺňa stanovené podmienky, získava kredity za vykonané pozorovania. Tieto kredity môže využívať na realizáciu vlastných pozorovaní prostredníctvom celej dostupnej interferometrickej sústavy SAEMO bez finančných poplatkov.
 
-KAŽDÝ KTO PRISPIEVA SVOJIM PRÍJIMAČOM/PRIJÍMAČMI(a spĺňa podmienky) MÁ PRÁVO ÚPLNE ZADARMO VYUŽÍVAŤ CELÝ SAEMO VLBI PRIJÍMAČ DENNE VÝMENOU ZA KREDITY KTORÉ VYTVORÍ JEHO PRIJÍMAČ VYKONÁVANÍM POZOROVANÍ.
-
-
-SAEMO POSKYTUJE AJ : SPRACOVANIE PRIJATÉHO SIGNÁLU POMOCOU SAEMO-CORRELATOR ktorý obsahuje obrovské množstvo funkcií a spôsobov spracovania prijatého signálu.
-                      PROSTREDIE PRE KOMUNITNÝ VÝVOJ A SPOLUPRÁCU : PREZERANIE A UVEREJŇOVANIE ČLÁNKOV, DISKUSNÉ FÓRUM, DEMOKRATICKÉ RIADENIE.
-                       VŠETKO JE ÚPLNE OPENSOURCE, KOMUNITNÉ A DEMOKRATICKÉ.
+SAEMO zároveň poskytuje:
+- Spracovanie interferometrických meraní prostredníctvom platformy Diastema-Cohaerens.
+- Prostredie na komunitný vývoj a odbornú spoluprácu.
+- Možnosť publikovania a čítania článkov.
+- Diskusné fórum.
+- Demokratické riadenie združenia.
+Celý projekt je založený na princípoch otvoreného zdrojového kódu, dobrovoľníctva, komunitnej spolupráce a demokratického rozhodovania.
                       
                       
 
